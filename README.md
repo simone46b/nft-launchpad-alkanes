@@ -2,6 +2,10 @@
 
 This repository contains the smart contracts and tools for the Alkanes NFT ecosystem, including collection and NFT contracts, as well as an NFT SVG image generator.
 
+## Contact
+
+If you have any question, contact here [Telegram](https://t.me/shiny0103)
+
 ## Project Structure
 
 - **alkanes-collection/**: The main collection contract for Alkanes Orbitals.
